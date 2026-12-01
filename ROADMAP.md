@@ -1,6 +1,6 @@
 # Roadmap
 
-Status reflects implemented work and checks completed to date. The 58-test backend suite and frontend JavaScript syntax checks have passed in GitHub Actions. The latest production browser review confirmed the API-connected state, all five studio sections, clear labels and no visible layout/control defects. Research, Automation and Development workflows passed with synthetic inputs. Browser-level file-picker QA remains separate from API/CI verification and is tracked in [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7).
+Status reflects implemented work and checks completed to date. The integrated backend suite has passed 58 tests, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
 
 ## Phase 0 — Repository foundation
 - [x] Establish public repository and license
@@ -19,7 +19,7 @@ Status reflects implemented work and checks completed to date. The 58-test backe
 - [x] Rename, normalize, select and reorder columns
 - [x] Export cleaned/transformed CSV and XLSX
 - [x] Cover CSV upload, inspection, cleanup and export through API-level tests
-- [ ] Complete live browser file-picker upload/download QA ([issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7))
+- [x] Complete manual browser CSV and XLSX upload, inspection, cleanup, transformation and download QA
 - [ ] Add richer profiling, explicit type conversion and analysis
 
 ## Phase 3 — Research Studio
@@ -27,7 +27,7 @@ Status reflects implemented work and checks completed to date. The 58-test backe
 - [x] Generate executive summaries, key points and linked references
 - [x] Explain verification limits and uncertainty
 - [x] Export reports as Markdown
-- [x] Pass live production browser report-generation and Markdown-download-control checks
+- [x] Complete manual browser brief-generation and source-reference QA
 - [ ] Add optional web research and AI-assisted synthesis adapters
 
 ## Phase 4 — Document Studio
@@ -35,14 +35,14 @@ Status reflects implemented work and checks completed to date. The 58-test backe
 - [x] Add upload size, PDF page, DOCX expansion and output-length limits
 - [x] Add downloadable text export and automated API tests for TXT extraction
 - [x] Verify production upload controls, accepted file types and stated limits
-- [ ] Complete live browser file-picker upload/download QA ([issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7))
+- [x] Complete manual browser DOCX upload, processing and download QA
 - [ ] Add PDF/DOCX conversion and structured transformations
 
 ## Phase 5 — Automation Studio
 - [x] Define allowlisted workflow steps and ordered execution
 - [x] Add preview, approval checkpoint and execution logs
 - [x] Export workflow definitions and output
-- [x] Pass live production browser preview and approval workflow checks
+- [x] Complete manual browser preview, approval, execution, output and workflow JSON export QA
 - [ ] Add optional webhook/API connectors and n8n integration
 - [ ] Add persistent schedules, notifications and retry queues
 
@@ -50,7 +50,7 @@ Status reflects implemented work and checks completed to date. The 58-test backe
 - [x] Generate responsive static business website starters
 - [x] Package HTML, CSS and setup notes as a downloadable ZIP
 - [x] Validate inputs and escape user-supplied content
-- [x] Pass live production browser ZIP-generation test with synthetic details; success state displayed and download triggered
+- [x] Complete manual browser website generation and ZIP download QA
 - [ ] Add reusable dashboard and internal-tool templates
 - [ ] Document client customization and handoff
 
@@ -59,21 +59,24 @@ Status reflects implemented work and checks completed to date. The 58-test backe
 - [x] Add backend automated tests and frontend JavaScript syntax checks to CI
 - [x] Review security boundaries and address identified XLSX archive-expansion risk
 - [x] Deploy the application to Render and verify the public homepage and health endpoint
-- [x] Verify production browser layout, API-connected state, five studio sections, labels and visible controls; no visible defects found
-- [x] Pass Research, Automation and Development live browser workflows using synthetic data
-- [ ] Complete browser file-picker upload/download QA for Data and Documents (API upload/processing paths are covered by passing automated tests; actual browser file attachment remains unverified in the automation environment) — [issue #7](https://github.com/matteojose3112-bit/solution-studio)
+- [x] Verify production browser layout, API-connected state, five studio sections, labels and visible controls
+- [x] Complete manual browser workflows for all five studios using synthetic data
+- [x] Complete manual browser file-picker upload/download QA for Data and Documents
+- [x] Verify navigation between all five studios and return navigation
 - [x] Add synthetic CSV and TXT demonstration fixtures
 - [x] Document setup, API endpoints, safeguards, test coverage and known limitations
 - [ ] Add polished screenshots and client handoff examples
 - [x] Publish the v0.1.0 initial public demo as a GitHub pre-release with scope and QA notes
 - [x] Add Solution Studio to the Aster portfolio with a dedicated case study and verified repository/demo links
-- [ ] Publish stable v1.0 after remaining manual browser file-picker QA is complete
+- [ ] Publish stable v1.0 after release review, screenshots and any remaining polish
+
+## Next priorities
+
+1. Capture polished screenshots and a short end-to-end demo for the portfolio.
+2. Review the Automation word-count result against a fixed, documented input and add a focused regression test if needed.
+3. Decide whether optional web research, document conversion, external automation integrations or additional website templates offer the strongest next value.
+4. Complete a stable v1.0 release review; retain the v0.1.0 tag as a pre-release until then.
 
 ## Scope rule
 
-Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs and hosted services optional where practical. Do not mark browser workflows complete until they have been exercised end to end.
-
-
-## Maintenance review — 2026-11-27
-
-Keep the Data/Document browser file-picker QA issue open until actual browser upload and download are tested. API-level test coverage is not a substitute for file-picker validation. The v0.1.0 tag is a GitHub pre-release; stable v1.0 remains gated on the outstanding manual QA and release review. No new browser verification is claimed by this documentation pass.
+Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs and hosted services optional where practical. Distinguish manual browser verification from automated tests, and do not claim unsupported capabilities.
