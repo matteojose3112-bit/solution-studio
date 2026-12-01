@@ -72,7 +72,7 @@ Open http://127.0.0.1:8000. Interactive API documentation is at http://127.0.0.1
 - Uploaded files and workflow inputs are processed in memory and are not persisted.
 - The public Render free-tier service may sleep when inactive.
 
-## Tests
+## Tests and browser QA
 
 Run the backend test suite from the repository root:
 
@@ -80,11 +80,22 @@ Run the backend test suite from the repository root:
 pytest
 ```
 
-The integrated backend suite has passed 58 tests, including API-level CSV upload/inspection/cleanup/export and TXT upload/extraction coverage. GitHub Actions CI has passed the backend suite and frontend JavaScript syntax checks.
+The integrated backend suite has passed 58 tests, including API-level CSV upload/inspection/cleanup/export and TXT upload/extraction coverage. GitHub Actions CI runs the backend test suite and frontend JavaScript syntax checks.
 
-The latest production browser review confirmed the API-connected state, all five studio sections, clear form labels and no visible layout or control defects. Research report generation and Markdown download controls passed; Automation preview, approval and output/export controls passed; and Development Studio successfully generated a website ZIP from synthetic test details, displaying its success message and triggering the download. The displayed studio numbering was verified in source as sequential 01–05; an automated review's suspected numbering inconsistency was a false positive. The separately tested SVG logo asset warning was not reproducible as a visible header defect.
+**Manual production browser QA completed on 2026-12-01**, using synthetic test content:
 
-Data and Documents upload controls and limits were inspected, but real browser file-picker upload/download remains unverified because the browser automation environment cannot attach local fixtures to file inputs. API-level CSV and TXT upload/processing coverage remains in the passing backend suite. This remaining manual end-to-end check is tracked in [issue #7](https://github.com/matteojose3112-bit/solution-studio). Synthetic CSV and TXT fixtures are provided in `examples/`.
+| Studio | Verified workflow | Result |
+|---|---|---|
+| Data | CSV and XLSX file selection, preview, inspection, cleanup, download, and column transformations | Pass |
+| Documents | DOCX file selection, processing, and downloaded output | Pass |
+| Research | Supplied-source brief generation, key points, linked reference, limitation notice and output | Pass |
+| Automation | Ordered text actions, preview/approval flow, step log, output download and workflow JSON export | Pass |
+| Development | Responsive static website starter generation and ZIP download | Pass |
+| Navigation | Move between all five studios and return without breaking the interface | Pass |
+
+The Data Studio test used a synthetic workbook/CSV with five columns, six records, one duplicate and two missing values. Research output clearly states that supplied source notes are organized but not independently browsed or verified. The Automation test reported two extracted unique email addresses; its word-count result should be interpreted against the exact submitted input when reproducing the test.
+
+This was a user-operated browser check. Browser/OS details and automated browser traces were not captured. The completed manual file-picker checks close the scope of [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7). The 58-test backend suite and CI results are separate automated checks; manual QA does not replace regression testing.
 
 ## Repository structure
 
@@ -110,8 +121,3 @@ Never commit API keys, credentials, private client documents or real customer da
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-
-## Documentation maintenance — 2026-11-27
-
-The public Render demo remains a v0.1.0 pre-release, not stable v1.0. Research, Automation and Development live browser workflows have been exercised successfully with synthetic inputs. Data and Documents API-level upload/processing are covered by backend tests, but real browser file-picker upload/download remains unverified and is tracked in [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7). Uploaded inputs are processed in memory; no persistent client files or workflows are claimed.
