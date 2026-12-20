@@ -80,3 +80,11 @@ Status reflects implemented work and checks completed to date. The integrated ba
 ## Scope rule
 
 Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs and hosted services optional where practical. Distinguish manual browser verification from automated tests, and do not claim unsupported capabilities.
+
+
+## Maintenance follow-up — 2026-12-20
+
+- [x] Preserve the completed five-studio browser QA record and 58-test backend suite result.
+- [ ] Capture polished screenshots and a concise end-to-end portfolio demo.
+- [ ] Reproduce the Automation word-count behavior with a fixed fixture and add a focused regression assertion if needed.
+- [ ] Complete stable v1.0 release review; retain v0.1.0 as a pre-release until that review is complete.
