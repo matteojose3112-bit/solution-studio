@@ -88,3 +88,9 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 - [ ] Capture polished screenshots and a concise end-to-end portfolio demo.
 - [ ] Reproduce the Automation word-count behavior with a fixed fixture and add a focused regression assertion if needed.
 - [ ] Complete stable v1.0 release review; retain v0.1.0 as a pre-release until that review is complete.
+
+## Dependency maintenance — 2026-12-20
+
+- [x] Configure weekly Dependabot checks for backend Python dependencies and GitHub Actions.
+- [x] Group compatible Python minor/patch updates to reduce review noise.
+- [ ] Review open dependency pull requests individually; merge only after compatibility and CI review.
