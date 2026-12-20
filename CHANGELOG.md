@@ -98,3 +98,9 @@ Only implemented changes and verified deployment facts are recorded here.
 
 - Reconfirmed the existing release boundary: five first-version studios are deployed, the 58-test backend suite and 2026-12-01 manual browser QA are documented, and v0.1.0 remains a pre-release.
 - Retained the known product limitations and next priorities; no runtime code, Render configuration, or deployment was changed in this documentation-only review.
+
+## 2026-12-20 — Dependency maintenance setup
+
+- Added weekly Dependabot coverage for backend Python dependencies and GitHub Actions, with compatible Python minor/patch updates grouped for review.
+- Confirmed the current `main` baseline has a successful GitHub Actions CI run.
+- Left generated dependency pull requests open for individual review; no dependency versions, application code, Render settings, or production data were changed.
