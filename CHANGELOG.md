@@ -104,3 +104,12 @@ Only implemented changes and verified deployment facts are recorded here.
 - Added weekly Dependabot coverage for backend Python dependencies and GitHub Actions, with compatible Python minor/patch updates grouped for review.
 - Confirmed the current `main` baseline has a successful GitHub Actions CI run.
 - Left generated dependency pull requests open for individual review; no dependency versions, application code, Render settings, or production data were changed.
+
+
+## Maintenance review — 2026-12-21
+
+- Reviewed the FastAPI route/service layout, CSV/XLSX/document handling paths, dependency constraints, and CI workflow.
+- The current `main` baseline `4bbda0f` has a successful GitHub Actions CI run. The existing five-studio MVP, 58-test backend suite, and documented manual browser QA remain the verified scope.
+- Research continues to organize supplied material rather than independently browse/verify sources; automation remains local and allowlisted; document conversion/editing and persistent uploaded-file storage are not claimed.
+- Nine dependency-update PRs remain open for individual compatibility review. No dependency PR was merged and no Render configuration, production service, or client data was changed.
+- No additional application-code change was justified by this review; preserve the current bounded modules and test coverage.
