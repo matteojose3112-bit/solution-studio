@@ -1,7 +1,7 @@
 """In-memory extraction for PDF, DOCX and UTF-8 text documents."""
 from io import BytesIO
 from pathlib import Path
-from zipfile import BadZipFile, ZipFile
+from zipfile import ZipFile
 
 from docx import Document
 from pypdf import PdfReader
@@ -89,7 +89,7 @@ def extract_document(filename: str, content: bytes) -> dict:
             page_count = None
         except DocumentProcessingError:
             raise
-        except (BadZipFile, Exception) as exc:
+        except Exception as exc:
             raise DocumentProcessingError("Could not read this DOCX. Check that it is a valid .docx document.") from exc
 
     extracted, truncated = _bounded_text(text)
