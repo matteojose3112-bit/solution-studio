@@ -128,3 +128,12 @@ MIT. See [LICENSE](LICENSE).
 The current five-studio release remains deployed on Render. The integrated backend suite is documented at 58 passing tests, and manual browser QA for all five studios, file selection/download paths, and navigation was completed on 2026-12-01 using synthetic data. Research still organizes user-supplied notes rather than independently browsing or verifying sources; Automation remains allowlisted and non-scheduled; generated websites are static starters only.
 
 Dependency maintenance is configured through weekly Dependabot checks for backend Python packages and GitHub Actions. Compatible Python minor/patch updates are grouped for review; generated dependency pull requests remain unmerged until their changes and CI results are reviewed. The latest main-branch CI run for the current maintenance baseline passed.
+
+
+## Maintenance review — 2026-12-21
+
+- Reviewed the FastAPI route/service layout, CSV/XLSX/document handling paths, dependency constraints, and CI workflow.
+- The current `main` baseline `4bbda0f` has a successful GitHub Actions CI run. The existing five-studio MVP, 58-test backend suite, and documented manual browser QA remain the verified scope.
+- Research continues to organize supplied material rather than independently browse/verify sources; automation remains local and allowlisted; document conversion/editing and persistent uploaded-file storage are not claimed.
+- Nine dependency-update PRs remain open for individual compatibility review. No dependency PR was merged and no Render configuration, production service, or client data was changed.
+- No additional application-code change was justified by this review; preserve the current bounded modules and test coverage.
