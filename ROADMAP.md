@@ -103,3 +103,7 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 - Research continues to organize supplied material rather than independently browse/verify sources; automation remains local and allowlisted; document conversion/editing and persistent uploaded-file storage are not claimed.
 - Nine dependency-update PRs remain open for individual compatibility review. No dependency PR was merged and no Render configuration, production service, or client data was changed.
 - No additional application-code change was justified by this review; preserve the current bounded modules and test coverage.
+
+## Follow-up code cleanup — 2026-12-21
+
+A source review found a redundant exception tuple in DOCX extraction: `except (BadZipFile, Exception)` was equivalent to `except Exception`. Removed the redundant `BadZipFile` import and simplified the handler without changing the error boundary or user-facing message. The existing DOCX archive-entry and uncompressed-size limits remain intact. The change is committed as `5e2fb2b`; its post-change CI run is pending.
