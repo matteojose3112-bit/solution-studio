@@ -122,13 +122,11 @@ Never commit API keys, credentials, private client documents or real customer da
 
 MIT. See [LICENSE](LICENSE).
 
-
 ## Maintenance review — 2026-12-20
 
 The current five-studio release remains deployed on Render. The integrated backend suite is documented at 58 passing tests, and manual browser QA for all five studios, file selection/download paths, and navigation was completed on 2026-12-01 using synthetic data. Research still organizes user-supplied notes rather than independently browsing or verifying sources; Automation remains allowlisted and non-scheduled; generated websites are static starters only.
 
 Dependency maintenance is configured through weekly Dependabot checks for backend Python packages and GitHub Actions. Compatible Python minor/patch updates are grouped for review; generated dependency pull requests remain unmerged until their changes and CI results are reviewed. The latest main-branch CI run for the current maintenance baseline passed.
-
 
 ## Maintenance review — 2026-12-21
 
@@ -140,4 +138,6 @@ Dependency maintenance is configured through weekly Dependabot checks for backen
 
 ## Follow-up code cleanup — 2026-12-21
 
-A source review found a redundant exception tuple in DOCX extraction: `except (BadZipFile, Exception)` was equivalent to `except Exception`. Removed the redundant `BadZipFile` import and simplified the handler without changing the error boundary or user-facing message. The existing DOCX archive-entry and uncompressed-size limits remain intact. The change is committed as `5e2fb2b`; its post-change CI run is pending.
+A source review found a redundant exception tuple in DOCX extraction: `except (BadZipFile, Exception)` was equivalent to `except Exception`. Removed the redundant `BadZipFile` import and simplified the handler without changing the error boundary or user-facing message. The existing DOCX archive-entry and uncompressed-size limits remain intact. The change is committed as `5e2fb2b`.
+
+The post-cleanup GitHub Actions CI run completed successfully on `main` at commit `f6911c5` (run [#50901561274](https://github.com/matteojose3112-bit/solution-studio/actions/runs/50901561274)). Backend tests and frontend syntax checks passed.
