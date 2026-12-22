@@ -93,7 +93,6 @@ Only implemented changes and verified deployment facts are recorded here.
 - Development Studio generates a static one-page starter; custom backend development and hosting are outside its current scope.
 - Uploaded files and workflow inputs are processed in memory and are not persisted.
 
-
 ## 2026-12-20 — Portfolio maintenance review
 
 - Reconfirmed the existing release boundary: five first-version studios are deployed, the 58-test backend suite and 2026-12-01 manual browser QA are documented, and v0.1.0 remains a pre-release.
@@ -105,7 +104,6 @@ Only implemented changes and verified deployment facts are recorded here.
 - Confirmed the current `main` baseline has a successful GitHub Actions CI run.
 - Left generated dependency pull requests open for individual review; no dependency versions, application code, Render settings, or production data were changed.
 
-
 ## Maintenance review — 2026-12-21
 
 - Reviewed the FastAPI route/service layout, CSV/XLSX/document handling paths, dependency constraints, and CI workflow.
@@ -116,4 +114,8 @@ Only implemented changes and verified deployment facts are recorded here.
 
 ## Follow-up code cleanup — 2026-12-21
 
-A source review found a redundant exception tuple in DOCX extraction: `except (BadZipFile, Exception)` was equivalent to `except Exception`. Removed the redundant `BadZipFile` import and simplified the handler without changing the error boundary or user-facing message. The existing DOCX archive-entry and uncompressed-size limits remain intact. The change is committed as `5e2fb2b`; its post-change CI run is pending.
+- Removed a redundant `BadZipFile` import and simplified the DOCX extraction handler from `except (BadZipFile, Exception)` to `except Exception`.
+- Preserved the existing DOCX archive-entry and uncompressed-size limits, error boundary, and user-facing error message.
+- The cleanup is included in `main` at commit `5e2fb2b`; the subsequent documentation commit is `f6911c5`.
+- Post-cleanup GitHub Actions CI completed successfully: backend tests and frontend syntax checks passed in [run #50901561274](https://github.com/matteojose3112-bit/solution-studio/actions/runs/50901561274).
+- No dependency-update PR was merged, and no Render configuration, production service, or client data was changed.
