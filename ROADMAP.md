@@ -75,12 +75,11 @@ Status reflects implemented work and checks completed to date. The integrated ba
 1. Capture polished screenshots and a short end-to-end demo for the portfolio.
 2. Review the Automation word-count result against a fixed, documented input and add a focused regression test if needed.
 3. Decide whether optional web research, document conversion, external automation integrations or additional website templates offer the strongest next value.
-4. Complete a stable v1.0 release review; retain the v0.1.0 tag as a pre-release until then.
+4. Complete a stable v1.0 release review; retain the v0.1.0 tag as a pre-release until that review is complete.
 
 ## Scope rule
 
 Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs and hosted services optional where practical. Distinguish manual browser verification from automated tests, and do not claim unsupported capabilities.
-
 
 ## Maintenance follow-up — 2026-12-20
 
@@ -95,7 +94,6 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 - [x] Group compatible Python minor/patch updates to reduce review noise.
 - [ ] Review open dependency pull requests individually; merge only after compatibility and CI review.
 
-
 ## Maintenance review — 2026-12-21
 
 - Reviewed the FastAPI route/service layout, CSV/XLSX/document handling paths, dependency constraints, and CI workflow.
@@ -106,4 +104,12 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 
 ## Follow-up code cleanup — 2026-12-21
 
-A source review found a redundant exception tuple in DOCX extraction: `except (BadZipFile, Exception)` was equivalent to `except Exception`. Removed the redundant `BadZipFile` import and simplified the handler without changing the error boundary or user-facing message. The existing DOCX archive-entry and uncompressed-size limits remain intact. The change is committed as `5e2fb2b`; its post-change CI run is pending.
+- [x] Remove the redundant `BadZipFile` import and simplify the DOCX extraction exception handler without changing its error boundary.
+- [x] Confirm the post-cleanup `main` commit passes GitHub Actions CI (58 backend tests and frontend syntax checks): [run #50901561274](https://github.com/matteojose3112-bit/solution-studio/actions/runs/50901561274).
+
+## Remaining release work
+
+- [ ] Capture polished screenshots and a concise end-to-end portfolio demo.
+- [ ] Reproduce and validate the Automation word-count result with a fixed input.
+- [ ] Review the nine open Dependabot pull requests individually; do not merge solely because the main-branch CI is green.
+- [ ] Complete stable v1.0 release review; keep v0.1.0 marked as a pre-release until then.
