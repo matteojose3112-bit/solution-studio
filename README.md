@@ -141,3 +141,12 @@ Dependency maintenance is configured through weekly Dependabot checks for backen
 A source review found a redundant exception tuple in DOCX extraction: `except (BadZipFile, Exception)` was equivalent to `except Exception`. Removed the redundant `BadZipFile` import and simplified the handler without changing the error boundary or user-facing message. The existing DOCX archive-entry and uncompressed-size limits remain intact. The change is committed as `5e2fb2b`.
 
 The post-cleanup GitHub Actions CI run completed successfully on `main` at commit `f6911c5` (run [#50901561274](https://github.com/matteojose3112-bit/solution-studio/actions/runs/50901561274)). Backend tests and frontend syntax checks passed.
+
+## Maintenance review — 2026-12-25
+
+- Rechecked the repository's documented product scope, five-studio architecture, dependency constraints, CI workflow, and current open dependency pull requests.
+- The latest main-branch commit at review time is `9ac7827`; GitHub Actions CI run [#178](https://github.com/matteojose3112-bit/solution-studio/actions/runs/51076129953) completed successfully on that exact commit.
+- The documented verification baseline remains 58 backend tests plus frontend JavaScript syntax checks; the manual browser QA record remains dated 2026-12-01 and used synthetic data.
+- Nine Dependabot pull requests remain open for individual compatibility review. No dependency PR was merged.
+- The v0.1.0 tag remains a pre-release; stable v1.0 still depends on release review and portfolio polish.
+- No new application-code change was justified by this maintenance pass. No Render configuration, production service, credentials, or client data was changed.
