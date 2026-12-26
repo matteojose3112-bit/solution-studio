@@ -4,6 +4,22 @@
 
 Solution Studio brings together five focused studios for research, document processing, data work, workflow automation and lightweight website generation. It favors deterministic code where possible, human review at decision points, and optional AI/integrations only where they add value.
 
+## Project overview
+
+**Problem:** Small teams often need practical help with research notes, document extraction, spreadsheet cleanup, repeatable text workflows, and simple website starting points—but these tasks are scattered across separate tools.
+
+**Solution:** Solution Studio combines five focused utilities in one web workspace: Research, Documents, Data, Automation, and Development. Core workflows are deterministic, with review checkpoints and clear boundaries around uploaded files and generated outputs.
+
+**Who benefits:** Freelancers, small-business operators, administrative teams, and analysts who need lightweight tools for document handling, data preparation, and repeatable office workflows.
+
+**Key features:** Source-note briefs; PDF/DOCX/TXT text extraction; CSV/XLSX inspection and cleanup; allowlisted text automation with preview and approval; static website starter generation; downloadable outputs; API health/version endpoints.
+
+**Technologies:** Python, FastAPI, Uvicorn, HTML, CSS, JavaScript, openpyxl, pypdf, python-docx, pytest, GitHub Actions, and Render.
+
+**Screenshots:** [Open the live application](https://solution-studio-secb.onrender.com). Dedicated screenshots are not yet committed; capture one representative screen from each studio and a completed data-cleaning workflow using synthetic files. The service may sleep on its free hosting tier.
+
+
+
 <https://solution-studio-secb.onrender.com>
 
 ## Live demo
