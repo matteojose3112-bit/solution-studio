@@ -16,7 +16,23 @@ Solution Studio brings together five focused studios for research, document proc
 
 **Technologies:** Python, FastAPI, Uvicorn, HTML, CSS, JavaScript, openpyxl, pypdf, python-docx, pytest, GitHub Actions, and Render.
 
-**Screenshots:** [Open the live application](https://solution-studio-secb.onrender.com). Dedicated screenshots are not yet committed; capture one representative screen from each studio and a completed data-cleaning workflow using synthetic files. The service may sleep on its free hosting tier.
+## Screenshots
+
+The screenshots below show the deployed Solution Studio interface and its five focused utilities. The images use demonstration content; do not treat them as real client data. Browse the [screenshots folder](./docs/screenshots/) to open the files individually.
+
+![Solution Studio screenshot 1](docs/screenshots/ss%201.png)
+
+![Solution Studio screenshot 2](docs/screenshots/ss%202.png)
+
+![Solution Studio screenshot 3](docs/screenshots/ss%203.png)
+
+![Solution Studio screenshot 4](docs/screenshots/ss%204.png)
+
+![Solution Studio screenshot 5](docs/screenshots/ss%205.png)
+
+![Solution Studio screenshot 6](docs/screenshots/ss%206.png)
+
+[Open the live application](https://solution-studio-secb.onrender.com). The service may sleep on its free hosting tier.
 
 
 
