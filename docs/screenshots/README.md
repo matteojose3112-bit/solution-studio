@@ -1,18 +1,20 @@
-# Project Screenshots
+# Solution Studio Screenshots
 
-Store approved, current screenshots of the application in this directory.
+This directory contains six screenshots of the deployed Solution Studio application. The images use demonstration content.
 
-## Suggested files
+## Files
 
-- `01-overview.png` — primary dashboard or home screen
-- `02-workflow.png` — the main workflow or feature in action
-- `03-details.png` — a useful detail, reporting, settings, or secondary view
+- [ss 1.png](./ss%201.png) — Screenshot 1
+- [ss 2.png](./ss%202.png) — Screenshot 2
+- [ss 3.png](./ss%203.png) — Screenshot 3
+- [ss 4.png](./ss%204.png) — Screenshot 4
+- [ss 5.png](./ss%205.png) — Screenshot 5
+- [ss 6.png](./ss%206.png) — Screenshot 6
+
+See the [root README](../../README.md#screenshots) for the embedded gallery and project overview.
 
 ## Screenshot guidelines
 
-- Capture the current version of the project.
-- Use clear, readable images with sensitive information removed.
-- Prefer PNG or WebP; keep file sizes reasonable.
-- Update the project's root README when screenshots are added so the images appear in the project overview.
-
-No screenshots have been added by this placeholder file alone.
+- Keep captures representative of the current application.
+- Use synthetic or explicitly authorized sample data.
+- Remove credentials, private documents, and real customer information before committing images.
