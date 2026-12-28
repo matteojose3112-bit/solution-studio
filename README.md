@@ -112,7 +112,7 @@ Run the backend test suite from the repository root:
 pytest
 ```
 
-The integrated backend suite has passed 58 tests, including API-level CSV upload/inspection/cleanup/export and TXT upload/extraction coverage. GitHub Actions CI runs the backend test suite and frontend JavaScript syntax checks.
+The integrated backend suite now passes 73 tests. Regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, and Automation approval/allowlist boundaries. GitHub Actions CI runs the backend test suite and frontend JavaScript syntax checks.
 
 **Manual production browser QA completed on 2026-12-01**, using synthetic test content:
 
@@ -191,3 +191,14 @@ The post-cleanup GitHub Actions CI run completed successfully on `main` at commi
 - The resulting dependency baseline is `actions/checkout@v7`, `pypdf>=7.4.2,<8.0`, `openpyxl>=3.1.5,<4.0`, and `uvicorn[standard]>=0.58.0,<1.0`.
 - GitHub Actions CI passed on the dependency consolidation commit `4bba642` (run [#199](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408556285)); the backend test suite and frontend JavaScript syntax checks completed successfully.
 - No Render settings, hosted service configuration, credentials, or client data were changed. The existing 58-test and 2026-12-01 manual browser QA records remain the documented verification baseline; no new manual browser QA was performed during this review.
+
+
+## API regression coverage — 2026-12-28
+
+- Expanded the automated backend suite from 58 to 73 tests with synthetic-only API regression cases.
+- Added upload-boundary checks for empty, malformed, invalid-encoding, exact-limit and over-limit CSV content; duplicate headers; and oversized document uploads.
+- Added document safeguards for invalid UTF-8, PDF page-count limits, DOCX archive expansion, output-text truncation, and safe filename handling.
+- Added Automation API checks for unsupported actions, invalid empty inputs/steps, and explicit approval-disabled execution of allowlisted actions.
+- GitHub Actions CI passed on the final test commit `80ff43c` in [run #204](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408930984), including backend tests and frontend JavaScript syntax checks.
+- The documented manual browser QA remains the 2026-12-01 synthetic-data pass. No new browser or accessibility QA was performed; schedule another manual pass before stable v1.0.
+- Uploaded files and workflow inputs remain in-memory only. No Render settings, hosted service, credentials, or client data were changed.
