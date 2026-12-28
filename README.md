@@ -112,7 +112,7 @@ Run the backend test suite from the repository root:
 pytest
 ```
 
-The integrated backend suite now passes 73 tests. Regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, and Automation approval/allowlist boundaries. GitHub Actions CI runs the backend test suite and frontend JavaScript syntax checks.
+The integrated backend suite now includes 85 tests, including Playwright browser smoke tests. API regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, temporary-upload cleanup, and Automation approval/allowlist boundaries. Browser tests exercise all five studios, synthetic file selection, processing, downloads, navigation, keyboard focus, form labels, and responsive layouts. GitHub Actions CI runs the full suite and frontend JavaScript syntax checks.
 
 **Manual production browser QA completed on 2026-12-01**, using synthetic test content:
 
@@ -127,7 +127,7 @@ The integrated backend suite now passes 73 tests. Regression coverage includes m
 
 The Data Studio test used a synthetic workbook/CSV with five columns, six records, one duplicate and two missing values. Research output clearly states that supplied source notes are organized but not independently browsed or verified. The Automation test reported two extracted unique email addresses; its word-count result should be interpreted against the exact submitted input when reproducing the test.
 
-This was a user-operated browser check. Browser/OS details and automated browser traces were not captured. The completed manual file-picker checks close the scope of [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7). The 58-test backend suite and CI results are separate automated checks; manual QA does not replace regression testing.
+This was a user-operated browser check. Browser/OS details and automated browser traces were not captured. The completed manual file-picker checks close the scope of [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7). The 85-test automated suite and CI results are separate from the manual QA record; automated browser smoke tests do not replace a fresh manual production/accessibility review. The next manual browser QA pass is not yet scheduled and remains a pre-v1.0 requirement.
 
 ## Repository structure
 
@@ -202,3 +202,13 @@ The post-cleanup GitHub Actions CI run completed successfully on `main` at commi
 - GitHub Actions CI passed on the final test commit `80ff43c` in [run #204](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408930984), including backend tests and frontend JavaScript syntax checks.
 - The documented manual browser QA remains the 2026-12-01 synthetic-data pass. No new browser or accessibility QA was performed; schedule another manual pass before stable v1.0.
 - Uploaded files and workflow inputs remain in-memory only. No Render settings, hosted service, credentials, or client data were changed.
+
+
+## Browser regression coverage — 2026-12-28
+
+- Added Playwright Chromium smoke tests for the five studio sections and navigation, CSV and TXT file-picker processing, output downloads, Research brief generation, Automation preview/approval, and Development ZIP generation.
+- Added keyboard-focus, accessible-label presence, and responsive-width smoke checks at mobile, tablet and desktop viewport widths.
+- Added an upload lifecycle regression assertion proving a disk-rolled multipart temporary file is closed after request completion.
+- Added a separate `backend/requirements-dev.txt` so Playwright is installed for development/CI tests without adding it to the Render runtime dependencies.
+- CI stores the JUnit XML test report as a seven-day artifact. Fixtures are synthetic; no user documents are uploaded.
+- The current automated test target is 85 tests. A fresh manual production browser/accessibility QA date has not yet been scheduled.
