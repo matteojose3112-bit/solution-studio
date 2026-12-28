@@ -165,3 +165,18 @@ Only implemented changes and verified deployment facts are recorded here.
 - Browser-level smoke tests, accessibility checks, explicit temporary-upload lifecycle assertions, and a fresh manual browser QA pass remain outstanding.
 - The documented manual browser QA record remains 2026-12-01; no new browser QA was performed during this API-focused pass.
 - No hosted Render configuration, credentials, or client data was changed.
+
+
+## 2026-12-28 — Browser regression coverage
+
+### Added
+- Added Playwright Chromium browser smoke tests for the five studio sections, navigation, synthetic CSV/TXT file selection and processing, downloads, Research generation, Automation approval, and Development ZIP generation.
+- Added keyboard-focus, accessible-label, and responsive-layout checks at mobile, tablet and desktop widths.
+- Added a regression test confirming multipart temporary upload files are closed after request completion.
+- Added `backend/requirements-dev.txt` to isolate Playwright from production dependencies.
+- Added JUnit XML reporting and a seven-day CI artifact for synthetic test results.
+
+### Notes
+- The full automated suite now contains 85 tests. The final CI result is tracked on the latest main commit.
+- Automated browser tests do not replace a fresh manual production/accessibility review. The next manual QA date is not scheduled; complete it before stable v1.0.
+- No Render configuration, hosted service, credentials, or client data was changed.
