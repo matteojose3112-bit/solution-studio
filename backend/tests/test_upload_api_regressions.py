@@ -145,3 +145,27 @@ def test_document_filename_is_reduced_to_basename() -> None:
     )
     assert response.status_code == 200
     assert response.json()["filename"] == "notes.txt"
+
+
+
+def test_uploaded_temporary_file_is_closed_after_request(monkeypatch) -> None:
+    import starlette.formparsers
+
+    original_factory = starlette.formparsers.SpooledTemporaryFile
+    uploaded_files = []
+
+    def track_spooled_file(*args, **kwargs):
+        handle = original_factory(*args, **kwargs)
+        uploaded_files.append(handle)
+        return handle
+
+    monkeypatch.setattr(starlette.formparsers, "SpooledTemporaryFile", track_spooled_file)
+    response = client.post(
+        "/api/documents/extract",
+        files={"file": ("large-synthetic.txt", b"x" * 1_100_000, "text/plain")},
+    )
+
+    assert response.status_code == 200
+    assert uploaded_files
+    assert all(handle.closed for handle in uploaded_files)
+    assert all(handle._rolled for handle in uploaded_files)
