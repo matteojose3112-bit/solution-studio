@@ -51,6 +51,7 @@ def run_workflow(input_text: str, steps: list[str]) -> dict:
             output = output.lower()
             message = "Converted text to lowercase."
         else:
+            # Count whitespace-delimited tokens in the current step output.
             count = len(output.split())
             output = f"Word count: {count}"
             message = f"Counted {count} word(s)."
