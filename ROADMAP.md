@@ -1,6 +1,6 @@
 # Roadmap
 
-Status reflects implemented work and checks completed to date. The integrated backend suite has passed 73 tests, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
+Status reflects implemented work and checks completed to date. The integrated automated suite contains 85 tests, including Playwright browser smoke checks, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
 
 ## Phase 0 — Repository foundation
 - [x] Establish public repository and license
@@ -149,3 +149,15 @@ No hosted Render configuration, production service, credentials, or client data 
 - [ ] Add keyboard-focus, accessible-label, and responsive-layout smoke checks.
 - [ ] Add explicit temporary-upload lifecycle assertions and CI failure artifacts.
 - [ ] Schedule and complete a fresh manual browser/accessibility QA pass before stable v1.0; the current documented manual pass remains dated 2026-12-01.
+
+
+## Browser regression coverage — 2026-12-28
+
+- [x] Add Playwright Chromium smoke tests for all five studio sections and navigation.
+- [x] Exercise synthetic CSV/TXT file-picker, processing and download flows.
+- [x] Exercise Research brief generation/download, Automation preview/approval/download, and Development ZIP generation.
+- [x] Add keyboard focus, accessible form-label and mobile/tablet/desktop horizontal-overflow smoke checks.
+- [x] Verify rolled multipart upload temporary files are closed after request completion.
+- [x] Add JUnit XML test-report artifact upload with seven-day retention; fixtures contain synthetic data only.
+- [x] Keep Playwright in development-only requirements, outside Render's production dependency set.
+- [ ] Schedule and complete a fresh manual production browser/accessibility QA pass before stable v1.0. The last documented manual pass remains 2026-12-01.
