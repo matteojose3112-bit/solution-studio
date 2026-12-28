@@ -131,3 +131,21 @@ Only implemented changes and verified deployment facts are recorded here.
 - No dependency PR was merged; dependency compatibility remains pending individual review.
 - The v0.1.0 release remains a pre-release. Stable v1.0 is still gated on release review and portfolio polish.
 - No application-code change was justified by this maintenance pass. No Render configuration, production service, credentials, or client data was changed.
+
+
+## 2026-12-28 — Dependency maintenance closeout
+
+### Changed
+- Merged Dependabot PR #10 to update `actions/checkout` from v4 to v7.
+- Merged Dependabot PR #16 to update the `pypdf` requirement to `>=7.4.2,<8.0`.
+- Updated `openpyxl` to `>=3.1.5,<4.0` and `uvicorn[standard]` to `>=0.58.0,<1.0` together on `main` after their individual PR branches conflicted with the requirements file changed by the first merge. Closed superseded PRs #13 and #14.
+
+### Verified
+- The individual Dependabot PR CI runs completed successfully before integration.
+- GitHub Actions CI passed on the consolidated dependency commit `4bba642`: [run #199](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408556285). Backend tests and frontend JavaScript syntax checks passed.
+- No open dependency-update PRs remain.
+
+### Notes
+- The existing five-studio product scope, 58-test documented baseline, and 2026-12-01 manual browser QA record remain unchanged.
+- Broader automated API/browser regression work remains tracked in [issue #19](https://github.com/matteojose3112-bit/solution-studio/issues/19).
+- No Render configuration, hosted service, credentials, or client data was changed.
