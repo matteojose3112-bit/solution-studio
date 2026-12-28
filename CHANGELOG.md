@@ -149,3 +149,19 @@ Only implemented changes and verified deployment facts are recorded here.
 - The existing five-studio product scope, 58-test documented baseline, and 2026-12-01 manual browser QA record remain unchanged.
 - Broader automated API/browser regression work remains tracked in [issue #19](https://github.com/matteojose3112-bit/solution-studio/issues/19).
 - No Render configuration, hosted service, credentials, or client data was changed.
+
+
+## 2026-12-28 — API regression coverage
+
+### Added
+- Added 12 API/document-upload regression tests for empty and malformed CSV, invalid UTF-8, exact and oversized upload limits, duplicate headers, oversized documents, PDF page limits, DOCX archive expansion, extracted-text truncation, and filename basename handling.
+- Added three Automation API regression tests for unsupported actions, empty input/steps, and the explicit approval-disabled path for allowlisted actions.
+
+### Verified
+- Expanded the backend suite from 58 to 73 passing tests.
+- GitHub Actions CI passed on commit `80ff43c` in [run #204](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408930984), including frontend JavaScript syntax checks.
+
+### Remaining
+- Browser-level smoke tests, accessibility checks, explicit temporary-upload lifecycle assertions, and a fresh manual browser QA pass remain outstanding.
+- The documented manual browser QA record remains 2026-12-01; no new browser QA was performed during this API-focused pass.
+- No hosted Render configuration, credentials, or client data was changed.
