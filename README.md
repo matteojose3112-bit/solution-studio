@@ -112,7 +112,7 @@ Run the backend test suite from the repository root:
 pytest
 ```
 
-The integrated automated test suite now includes 85 tests, including Playwright browser smoke tests. API regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, temporary-upload cleanup, and Automation approval/allowlist boundaries. Browser tests exercise all five studios, synthetic file selection, processing, downloads, navigation, keyboard focus, form labels, and responsive layouts. GitHub Actions CI runs the full suite and frontend JavaScript syntax checks.
+The integrated automated test suite now includes 86 tests, including Playwright browser smoke tests. API regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, temporary-upload cleanup, and Automation approval/allowlist boundaries. Browser tests exercise all five studios, synthetic file selection, processing, downloads, navigation, keyboard focus, form labels, and responsive layouts. GitHub Actions CI runs the full suite and frontend JavaScript syntax checks.
 
 **Manual production browser QA completed on 2026-12-01**, using synthetic test content:
 
@@ -125,9 +125,9 @@ The integrated automated test suite now includes 85 tests, including Playwright 
 | Development | Responsive static website starter generation and ZIP download | Pass |
 | Navigation | Move between all five studios and return without breaking the interface | Pass |
 
-The Data Studio test used a synthetic workbook/CSV with five columns, six records, one duplicate and two missing values. Research output clearly states that supplied source notes are organized but not independently browsed or verified. The Automation test reported two extracted unique email addresses; its word-count result should be interpreted against the exact submitted input when reproducing the test.
+The Data Studio test used a synthetic workbook/CSV with five columns, six records, one duplicate and two missing values. Research output clearly states that supplied source notes are organized but not independently browsed or verified. The Automation word-count behavior is now pinned by a fixed regression fixture: `Contact: alex@example.com` followed by `Backup: sam@example.org`, processed with `extract_emails` and then `count_words`, produces `Word count: 2`. The count applies to whitespace-delimited tokens in the output of the preceding step.
 
-This was a user-operated browser check. Browser/OS details and automated browser traces were not captured. The completed manual file-picker checks close the scope of [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7). The 85-test automated suite and CI results are separate from the manual QA record; automated browser smoke tests do not replace a fresh manual production/accessibility review. The next manual browser QA pass is not yet scheduled and remains a pre-v1.0 requirement.
+This was a user-operated browser check. Browser/OS details and automated browser traces were not captured. The completed manual file-picker checks close the scope of [issue #7](https://github.com/matteojose3112-bit/solution-studio/issues/7). The 86-test automated suite and CI results are separate from the manual QA record; automated browser smoke tests do not replace a fresh manual production/accessibility review. The next manual browser QA pass is not yet scheduled and remains a pre-v1.0 requirement.
 
 ## Repository structure
 
