@@ -190,3 +190,16 @@ Only implemented changes and verified deployment facts are recorded here.
 
 ### Verification
 - The regression test is included in the main-branch CI suite; verification is pending the resulting GitHub Actions run.
+
+
+## 2026-12-28 — Final regression verification
+
+### Verified
+- GitHub Actions CI passed on `main` at commit `278399f` in [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- All 86 backend/API/Playwright tests passed; frontend JavaScript syntax checks passed.
+- CI uploaded the synthetic JUnit XML test report with seven-day retention.
+- The Automation word-count regression is now covered by the fixed two-address fixture and expected output `Word count: 2`.
+
+### Remaining
+- A fresh manual production browser/accessibility review is still unscheduled. The last documented manual QA remains 2026-12-01.
+- Portfolio demo capture and stable v1.0 release review remain open.
