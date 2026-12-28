@@ -37,4 +37,4 @@ uvicorn app.main:app --reload --app-dir backend
 
 ## Tests
 
-Run `pytest` from the repository root. The suite covers the system endpoints and frontend entry point.
+Install test-only dependencies and Chromium, then run `pytest -ra` from the repository root:\n\n```bash\npython -m pip install -r backend/requirements-dev.txt\npython -m playwright install chromium\npytest -ra\n```\n\nThe suite includes API regressions and Playwright browser smoke tests for all five studios, synthetic file-picker flows, downloads, navigation, keyboard focus, form labels and responsive layouts. CI uploads the synthetic JUnit report as a seven-day artifact. Playwright is intentionally kept out of the production `requirements.txt`.
