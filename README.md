@@ -215,7 +215,7 @@ The post-cleanup GitHub Actions CI run completed successfully on `main` at commi
 
 ## Latest automated verification — 2026-12-28
 
-- GitHub Actions CI passed on the current `main` head, commit `278399f`, in [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- The latest application/test commit, `278399f`, passed GitHub Actions CI in [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509). Subsequent commits only update portfolio documentation.
 - The backend/browser job collected and passed all **86 tests** (including Playwright Chromium smoke checks); frontend JavaScript syntax checks also passed.
 - CI uploaded the synthetic JUnit test report as a seven-day artifact. The run reported one third-party Starlette/httpx deprecation warning; it did not fail the suite.
 - This automated result does not constitute a new manual production browser/accessibility review. The last documented manual pass remains 2026-12-01, and a fresh pass is still required before stable v1.0.
