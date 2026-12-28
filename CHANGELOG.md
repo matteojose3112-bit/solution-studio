@@ -180,3 +180,13 @@ Only implemented changes and verified deployment facts are recorded here.
 - The full automated suite now contains 85 tests. The final CI result is tracked on the latest main commit.
 - Automated browser tests do not replace a fresh manual production/accessibility review. The next manual QA date is not scheduled; complete it before stable v1.0.
 - No Render configuration, hosted service, credentials, or client data was changed.
+
+
+## 2026-12-28 — Automation word-count regression
+
+### Changed
+- Clarified that the Automation `count_words` action counts whitespace-delimited tokens in the current step output.
+- Added a fixed synthetic regression fixture: extracting two email addresses on separate lines and then counting words returns `Word count: 2`.
+
+### Verification
+- The regression test is included in the main-branch CI suite; verification is pending the resulting GitHub Actions run.
