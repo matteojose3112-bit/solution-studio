@@ -101,7 +101,7 @@ Open http://127.0.0.1:8000. Interactive API documentation is at http://127.0.0.1
 - Document Studio extracts text and metadata; document conversion and editing are not implemented.
 - Automation Studio supports built-in text actions only. It does not run arbitrary code or shell commands, make outbound requests, persist workflows or schedule jobs.
 - Development Studio generates a static one-page starter. It does not create a custom backend, deploy or host the generated site.
-- Uploaded files and workflow inputs are processed in memory and are not persisted.
+- Uploaded files are processed for the request only. Multipart temporary files are closed after completion; uploaded content is not retained as application data. Large uploads may be transiently spooled by the framework before cleanup.
 - The public Render free-tier service may sleep when inactive.
 
 ## Tests and browser QA
