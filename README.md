@@ -212,3 +212,11 @@ The post-cleanup GitHub Actions CI run completed successfully on `main` at commi
 - Added a separate `backend/requirements-dev.txt` so Playwright is installed for development/CI tests without adding it to the Render runtime dependencies.
 - CI stores the JUnit XML test report as a seven-day artifact. Fixtures are synthetic; no user documents are uploaded.
 - The current automated test target is 85 tests. A fresh manual production browser/accessibility QA date has not yet been scheduled.
+
+
+## Latest automated verification — 2026-12-28
+
+- GitHub Actions CI passed on the current `main` head, commit `278399f`, in [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- The backend/browser job collected and passed all **86 tests** (including Playwright Chromium smoke checks); frontend JavaScript syntax checks also passed.
+- CI uploaded the synthetic JUnit test report as a seven-day artifact. The run reported one third-party Starlette/httpx deprecation warning; it did not fail the suite.
+- This automated result does not constitute a new manual production browser/accessibility review. The last documented manual pass remains 2026-12-01, and a fresh pass is still required before stable v1.0.
