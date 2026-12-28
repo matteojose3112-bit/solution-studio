@@ -21,7 +21,17 @@ jobs:
       - name: Install Chromium for browser tests
         run: python -m playwright install --with-deps chromium
       - name: Run backend and browser tests
-        run: pytest
+        run: |
+          mkdir -p test-results
+          pytest -ra --junitxml=test-results/junit.xml
+      - name: Upload synthetic test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: solution-studio-test-results
+          path: test-results/junit.xml
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
