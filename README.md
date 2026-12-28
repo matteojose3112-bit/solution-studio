@@ -112,7 +112,7 @@ Run the backend test suite from the repository root:
 pytest
 ```
 
-The integrated backend suite now includes 85 tests, including Playwright browser smoke tests. API regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, temporary-upload cleanup, and Automation approval/allowlist boundaries. Browser tests exercise all five studios, synthetic file selection, processing, downloads, navigation, keyboard focus, form labels, and responsive layouts. GitHub Actions CI runs the full suite and frontend JavaScript syntax checks.
+The integrated automated test suite now includes 85 tests, including Playwright browser smoke tests. API regression coverage includes malformed and empty CSV uploads, UTF-8 validation, exact and over-limit upload sizes, duplicate headers, CSV/XLSX row and archive safeguards, PDF page limits, DOCX archive expansion, extracted-text truncation, temporary-upload cleanup, and Automation approval/allowlist boundaries. Browser tests exercise all five studios, synthetic file selection, processing, downloads, navigation, keyboard focus, form labels, and responsive layouts. GitHub Actions CI runs the full suite and frontend JavaScript syntax checks.
 
 **Manual production browser QA completed on 2026-12-01**, using synthetic test content:
 
