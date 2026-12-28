@@ -74,7 +74,7 @@ def page(browser: Browser, app_url: str) -> Page:
     context = browser.new_context(accept_downloads=True, viewport={"width": 1280, "height": 900})
     page = context.new_page()
     page.goto(app_url, wait_until="networkidle")
-    page.locator("#api-status").get_by_text("API connected").wait_for()
+    page.wait_for_function(() => document.querySelector("#api-status")?.textContent === "API connected")
     yield page
     context.close()
 
