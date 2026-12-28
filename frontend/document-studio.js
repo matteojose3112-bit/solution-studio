@@ -53,7 +53,7 @@ if (documentForm) {
         URL.revokeObjectURL(url);
       });
       output.hidden = false;
-      message.textContent = "Extraction complete. Your file was processed in memory and was not saved.";
+      message.textContent = "Extraction complete. Temporary upload data was closed; the file was not retained.";
     } catch (error) {
       message.textContent = error.message || "Document extraction failed.";
     } finally {
