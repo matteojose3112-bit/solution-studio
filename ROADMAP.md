@@ -168,4 +168,13 @@ No hosted Render configuration, production service, credentials, or client data 
 - [x] Reproduce the previously observed count of two with a fixed synthetic input containing two email addresses on separate lines.
 - [x] Add a regression test for the ordered `extract_emails` then `count_words` workflow; expected output is `Word count: 2`.
 - [x] Clarify that `count_words` counts whitespace-delimited tokens in the current step output, so step order affects the result.
-- [ ] Confirm the new test and frontend syntax checks pass in GitHub Actions before treating the change as verified.
+- [x] Confirm the regression test and frontend syntax checks pass in GitHub Actions: 86 tests passed on commit `278399f` in [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+
+
+## Final regression verification — 2026-12-28
+
+- [x] Confirm the latest `main` commit `278399f` passes GitHub Actions CI: [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- [x] Confirm all 86 backend/API/Playwright tests pass and frontend JavaScript syntax checks pass.
+- [x] Confirm the synthetic JUnit XML report is retained as a seven-day CI artifact.
+- [ ] Schedule and complete a fresh manual production browser/accessibility QA pass; the last documented manual pass remains 2026-12-01.
+- [ ] Capture a concise end-to-end portfolio demo and complete stable v1.0 release review.
