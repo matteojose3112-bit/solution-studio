@@ -1,6 +1,6 @@
 # Roadmap
 
-Status reflects implemented work and checks completed to date. The integrated automated suite contains 85 tests, including Playwright browser smoke checks, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
+Status reflects implemented work and checks completed to date. The integrated automated suite contains 86 tests, including Playwright browser smoke checks, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
 
 ## Phase 0 — Repository foundation
 - [x] Establish public repository and license
@@ -73,7 +73,7 @@ Status reflects implemented work and checks completed to date. The integrated au
 ## Next priorities
 
 1. Capture polished screenshots and a short end-to-end demo for the portfolio.
-2. Review the Automation word-count result against a fixed, documented input and add a focused regression test if needed.
+2. [x] Reproduce the Automation word-count result with a fixed input and add a focused regression test.
 3. Decide whether optional web research, document conversion, external automation integrations or additional website templates offer the strongest next value.
 4. Complete a stable v1.0 release review; retain the v0.1.0 tag as a pre-release until that review is complete.
 
@@ -85,7 +85,7 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 
 - [x] Preserve the completed five-studio browser QA record and 58-test backend suite result.
 - [ ] Capture polished screenshots and a concise end-to-end portfolio demo.
-- [ ] Reproduce the Automation word-count behavior with a fixed fixture and add a focused regression assertion if needed.
+- [x] Reproduce the Automation word-count behavior with a fixed fixture and add a focused regression assertion.
 - [ ] Complete stable v1.0 release review; retain v0.1.0 as a pre-release until that review is complete.
 
 ## Dependency maintenance — 2026-12-20
@@ -110,7 +110,7 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 ## Remaining release work
 
 - [ ] Capture polished screenshots and a concise end-to-end portfolio demo.
-- [ ] Reproduce and validate the Automation word-count result with a fixed input.
+- [x] Reproduce and validate the Automation word-count result with a fixed input; the regression fixture confirms two extracted email addresses produce a count of two.
 - [ ] Review the nine open Dependabot pull requests individually; do not merge solely because the main-branch CI is green.
 - [ ] Complete stable v1.0 release review; keep v0.1.0 marked as a pre-release until then.
 
@@ -161,3 +161,11 @@ No hosted Render configuration, production service, credentials, or client data 
 - [x] Add JUnit XML test-report artifact upload with seven-day retention; fixtures contain synthetic data only.
 - [x] Keep Playwright in development-only requirements, outside Render's production dependency set.
 - [ ] Schedule and complete a fresh manual production browser/accessibility QA pass before stable v1.0. The last documented manual pass remains 2026-12-01.
+
+
+## Automation word-count regression — 2026-12-28
+
+- [x] Reproduce the previously observed count of two with a fixed synthetic input containing two email addresses on separate lines.
+- [x] Add a regression test for the ordered `extract_emails` then `count_words` workflow; expected output is `Word count: 2`.
+- [x] Clarify that `count_words` counts whitespace-delimited tokens in the current step output, so step order affects the result.
+- [ ] Confirm the new test and frontend syntax checks pass in GitHub Actions before treating the change as verified.
