@@ -66,13 +66,14 @@ Status reflects implemented work and checks completed to date. The integrated au
 - [x] Add synthetic CSV and TXT demonstration fixtures
 - [x] Document setup, API endpoints, safeguards, test coverage and known limitations
 - [ ] Add polished screenshots and client handoff examples
+- [x] Prepare a portfolio demo recording guide with a 75–100 second storyboard, narration prompts, and a synthetic-data preflight checklist
 - [x] Publish the v0.1.0 initial public demo as a GitHub pre-release with scope and QA notes
 - [x] Add Solution Studio to the Aster portfolio with a dedicated case study and verified repository/demo links
 - [ ] Publish stable v1.0 after release review, screenshots and any remaining polish
 
 ## Next priorities
 
-1. Capture polished screenshots and a short end-to-end demo for the portfolio.
+1. Complete the fresh manual production/accessibility QA, then capture polished screenshots and a short end-to-end demo using [the recording guide](docs/portfolio-demo-guide.md).
 2. [x] Reproduce the Automation word-count result with a fixed input and add a focused regression test.
 3. Decide whether optional web research, document conversion, external automation integrations or additional website templates offer the strongest next value.
 4. Complete a stable v1.0 release review; retain the v0.1.0 tag as a pre-release until that review is complete.
@@ -178,3 +179,12 @@ No hosted Render configuration, production service, credentials, or client data 
 - [x] Confirm the synthetic JUnit XML report is retained as a seven-day CI artifact.
 - [ ] Schedule and complete a fresh manual production browser/accessibility QA pass; the last documented manual pass remains 2026-12-01.
 - [ ] Capture a concise end-to-end portfolio demo and complete stable v1.0 release review.
+
+
+## Portfolio presentation preparation — 2026-12-28
+
+- [x] Add a concise demo recording guide with a five-studio storyboard, suggested narration, synthetic-data requirements, and pre-recording checklist.
+- [x] Link the guide from the README and remove the redundant standalone live-demo URL.
+- [ ] Complete a fresh manual production/accessibility QA pass before recording; the last documented manual pass remains 2026-12-01.
+- [ ] Capture polished screenshots and publish the short portfolio walkthrough.
+- [ ] Complete stable v1.0 release review; retain v0.1.0 as a pre-release until all release gates are satisfied.
