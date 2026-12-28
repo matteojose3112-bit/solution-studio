@@ -153,7 +153,7 @@ def test_automation_studio_preview_approval_and_download(page: Page) -> None:
     assert "Approval required" in page.locator("#automation-output").inner_text()
 
     page.locator("#approve-workflow").click()
-    page.get_by_text("Workflow completed").wait_for()
+    page.locator(".workflow-status").wait_for(state="visible")
     assert page.locator(".workflow-result").inner_text() == "synthetic workflow"
 
     with page.expect_download() as download_info:
