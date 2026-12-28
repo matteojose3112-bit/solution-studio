@@ -1,6 +1,6 @@
 # Roadmap
 
-Status reflects implemented work and checks completed to date. The integrated backend suite has passed 58 tests, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
+Status reflects implemented work and checks completed to date. The integrated backend suite has passed 73 tests, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
 
 ## Phase 0 — Repository foundation
 - [x] Establish public repository and license
@@ -138,3 +138,14 @@ No application-code change was justified by this maintenance pass. No production
 - [ ] Capture a concise end-to-end portfolio demo and complete stable v1.0 release review.
 
 No hosted Render configuration, production service, credentials, or client data was changed.
+
+
+## API regression coverage — 2026-12-28
+
+- [x] Expand backend API regression coverage from 58 to 73 passing tests using synthetic fixtures.
+- [x] Cover malformed/empty CSV, invalid UTF-8, exact and oversized upload boundaries, duplicate headers, document upload limits, PDF page limits, DOCX archive expansion, extracted-text caps, and Automation allowlist/approval boundaries.
+- [x] Verify GitHub Actions CI on test commit `80ff43c`: [run #204](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408930984).
+- [ ] Add automated browser smoke tests for the five studios, file picker/download flows, and navigation.
+- [ ] Add keyboard-focus, accessible-label, and responsive-layout smoke checks.
+- [ ] Add explicit temporary-upload lifecycle assertions and CI failure artifacts.
+- [ ] Schedule and complete a fresh manual browser/accessibility QA pass before stable v1.0; the current documented manual pass remains dated 2026-12-01.
