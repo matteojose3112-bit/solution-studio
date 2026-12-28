@@ -25,7 +25,7 @@ def test_rejects_invalid_workflows(text, steps):
         run_workflow(text, steps)
 
 def test_counts_extracted_email_addresses_with_fixed_input():
-    text = "Contact: alex@example.com\\nBackup: sam@example.org"
+    text = "Contact: alex@example.com\nBackup: sam@example.org"
     result = run_workflow(text, ["extract_emails", "count_words"])
     assert result["output"] == "Word count: 2"
     assert result["log"][-1]["message"] == "Counted 2 word(s)."
