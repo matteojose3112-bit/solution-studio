@@ -174,7 +174,7 @@ No hosted Render configuration, production service, credentials, or client data 
 
 ## Final regression verification — 2026-12-28
 
-- [x] Confirm the latest `main` commit `278399f` passes GitHub Actions CI: [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- [x] Confirm the latest application/test commit `278399f` passes GitHub Actions CI: [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509). Subsequent commits update portfolio documentation only.
 - [x] Confirm all 86 backend/API/Playwright tests pass and frontend JavaScript syntax checks pass.
 - [x] Confirm the synthetic JUnit XML report is retained as a seven-day CI artifact.
 - [ ] Schedule and complete a fresh manual production browser/accessibility QA pass; the last documented manual pass remains 2026-12-01.
