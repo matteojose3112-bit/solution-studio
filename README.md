@@ -35,9 +35,6 @@ The screenshots below show the deployed Solution Studio interface and its five f
 [Open the live application](https://solution-studio-secb.onrender.com). The service may sleep on its free hosting tier.
 
 
-
-<https://solution-studio-secb.onrender.com>
-
 ## Live demo
 
 The application is deployed as a public Render web service. The initial public demo is tagged as [v0.1.0 pre-release](https://github.com/matteojose3112-bit/solution-studio/releases/tag/v0.1.0); it is not a stable v1.0 release. The project is also featured in the [Aster portfolio](https://matteojose3112-bit.github.io/aster/) with a [dedicated case study](https://github.com/matteojose3112-bit/aster/blob/master/docs/case-studies/solution-studio.md). The health endpoint is available at [/api/health](https://solution-studio-secb.onrender.com/api/health).
@@ -46,6 +43,8 @@ The application is deployed as a public Render web service. The initial public d
 - Five functional first-version studios
 - Automated backend tests and frontend JavaScript syntax checks in GitHub Actions
 - Free-tier hosting; the service may take longer to respond after periods of inactivity
+
+For a concise walkthrough, see the [portfolio demo recording guide](docs/portfolio-demo-guide.md). It includes a 75–100 second storyboard, narration prompts, synthetic-data guidance, and a pre-recording checklist. Complete the separate manual production/accessibility QA before recording.
 
 ## The five studios
 
