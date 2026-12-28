@@ -44,7 +44,7 @@ The application is deployed as a public Render web service. The initial public d
 - Automated backend tests and frontend JavaScript syntax checks in GitHub Actions
 - Free-tier hosting; the service may take longer to respond after periods of inactivity
 
-For a concise walkthrough, see the [portfolio demo recording guide](docs/portfolio-demo-guide.md). It includes a 75–100 second storyboard, narration prompts, synthetic-data guidance, and a pre-recording checklist. Complete the separate manual production/accessibility QA before recording.
+For a concise walkthrough, see the [portfolio demo recording guide](docs/portfolio-demo-guide.md). It includes a 75–100 second storyboard, narration prompts, synthetic-data guidance, and a pre-recording checklist. Use the [stable v1.0 release readiness checklist](docs/release-readiness-checklist.md) to record the manual production/accessibility QA evidence, portfolio assets, and final release decision. Complete the separate manual QA before recording.
 
 ## The five studios
 
