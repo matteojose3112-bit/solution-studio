@@ -203,3 +203,15 @@ Only implemented changes and verified deployment facts are recorded here.
 ### Remaining
 - A fresh manual production browser/accessibility review is still unscheduled. The last documented manual QA remains 2026-12-01.
 - Portfolio demo capture and stable v1.0 release review remain open.
+
+
+## 2026-12-28 — Portfolio presentation preparation
+
+### Added
+- Added `docs/portfolio-demo-guide.md` with a 75–100 second five-studio storyboard, narration prompts, synthetic-data requirements, and a pre-recording checklist.
+- Linked the guide from the README and removed a redundant standalone live-demo URL.
+
+### Remaining
+- A fresh manual production browser/accessibility review must be completed before recording; the last documented manual QA remains 2026-12-01.
+- Polished screenshot capture, the actual walkthrough recording, and stable v1.0 release review remain outstanding.
+- No Render configuration, production deployment, credentials, or client data was changed.
