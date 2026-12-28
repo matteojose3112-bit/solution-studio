@@ -215,3 +215,16 @@ Only implemented changes and verified deployment facts are recorded here.
 - A fresh manual production browser/accessibility review must be completed before recording; the last documented manual QA remains 2026-12-01.
 - Polished screenshot capture, the actual walkthrough recording, and stable v1.0 release review remain outstanding.
 - No Render configuration, production deployment, credentials, or client data was changed.
+
+## 2026-12-28 — Stable release readiness
+
+### Added
+- Added `docs/release-readiness-checklist.md` to separate automated CI evidence, hands-on production/browser/accessibility QA, portfolio capture, and final release approval.
+- Included functional journey checks for all five studios, keyboard/accessibility and responsive review prompts, privacy safeguards for demo assets, and a release evidence record.
+- Linked the checklist from the README and roadmap.
+
+### Remaining
+- The checklist is a preparation aid, not evidence that manual QA has been performed. The last documented manual production browser QA remains 2026-12-01.
+- Fresh manual QA, polished screenshots, the walkthrough recording, and stable v1.0 approval remain open.
+- No production deployment, Render configuration, credentials, or client data was changed.
+
