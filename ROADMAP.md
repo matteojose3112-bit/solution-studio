@@ -92,7 +92,7 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 
 - [x] Configure weekly Dependabot checks for backend Python dependencies and GitHub Actions.
 - [x] Group compatible Python minor/patch updates to reduce review noise.
-- [ ] Review open dependency pull requests individually; merge only after compatibility and CI review.
+- [x] Review dependency update PRs #10, #13, #14 and #16. Merge validated checkout/pypdf updates; consolidate the openpyxl/uvicorn requirement changes directly on main after branch conflicts; close the superseded PRs.
 
 ## Maintenance review — 2026-12-21
 
@@ -125,3 +125,16 @@ Prioritize complete, reliable demonstrations over feature counts. Keep paid APIs
 - [ ] Complete stable v1.0 release review; keep v0.1.0 marked as a pre-release until then.
 
 No application-code change was justified by this maintenance pass. No production service, deployment configuration, credentials, or client data was changed.
+
+
+## Maintenance review — 2026-12-28
+
+- [x] Review the four outstanding dependency-update PRs and their individual CI runs.
+- [x] Merge the validated GitHub Actions checkout and pypdf updates (#10 and #16).
+- [x] Apply the validated openpyxl and uvicorn requirement updates together on `main`; close superseded PRs #13 and #14 after their branches conflicted with the updated requirements file.
+- [x] Confirm the resulting `main` commit `4bba642` passes GitHub Actions CI (backend tests and frontend JavaScript syntax checks): [run #199](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408556285).
+- [x] Confirm no dependency-update pull requests remain open.
+- [ ] Expand automated API/browser regression coverage tracked in [issue #19](https://github.com/matteojose3112-bit/solution-studio/issues/19).
+- [ ] Capture a concise end-to-end portfolio demo and complete stable v1.0 release review.
+
+No hosted Render configuration, production service, credentials, or client data was changed.
