@@ -147,6 +147,7 @@ def test_research_studio_generates_and_downloads_brief(page: Page) -> None:
 
 def test_automation_studio_preview_approval_and_download(page: Page) -> None:
     page.locator("#automation-input").fill("  synthetic   workflow  ")
+    page.locator('input[name="workflow-step"][value="collapse_whitespace"]').check()
     page.locator("#automation-form button[type='submit']").click()
     page.locator("#approve-workflow").wait_for(state="visible")
     assert "Approval required" in page.locator("#automation-output").inner_text()
