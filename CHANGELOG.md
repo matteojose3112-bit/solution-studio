@@ -177,7 +177,7 @@ Only implemented changes and verified deployment facts are recorded here.
 - Added JUnit XML reporting and a seven-day CI artifact for synthetic test results.
 
 ### Notes
-- The full automated suite now contains 85 tests. The final CI result is tracked on the latest main commit.
+- The full automated suite now contains 86 tests; all 86 passed on commit `278399f` in [CI run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
 - Automated browser tests do not replace a fresh manual production/accessibility review. The next manual QA date is not scheduled; complete it before stable v1.0.
 - No Render configuration, hosted service, credentials, or client data was changed.
 
@@ -189,7 +189,7 @@ Only implemented changes and verified deployment facts are recorded here.
 - Added a fixed synthetic regression fixture: extracting two email addresses on separate lines and then counting words returns `Word count: 2`.
 
 ### Verification
-- The regression test is included in the main-branch CI suite; verification is pending the resulting GitHub Actions run.
+- The regression test passed in the main-branch CI suite: all 86 tests passed on commit `278399f` in [CI run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
 
 
 ## 2026-12-28 — Final regression verification
