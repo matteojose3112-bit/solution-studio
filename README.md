@@ -103,6 +103,12 @@ Open http://127.0.0.1:8000. Interactive API documentation is at http://127.0.0.1
 - Uploaded files are processed for the request only. Multipart temporary files are closed after completion; uploaded content is not retained as application data. Large uploads may be transiently spooled by the framework before cleanup.
 - The public Render free-tier service may sleep when inactive.
 
+## Latest repository verification — 2026-12-29
+
+- Current `main` commit `178fd7c0c6a903a146106c7f2a775f2bc975bf80` passed CI [run #249](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52415442307).
+- The 86-test API/Playwright suite and frontend JavaScript syntax checks remain green. The full 86-test result is recorded in [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- A fresh manual production/accessibility pass remains outstanding; keep `v0.1.0` as a pre-release until the release checklist is completed.
+
 ## Tests and browser QA
 
 Run the backend test suite from the repository root:
