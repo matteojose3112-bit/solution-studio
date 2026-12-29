@@ -188,3 +188,14 @@ No hosted Render configuration, production service, credentials, or client data 
 - [ ] Complete a fresh manual production/accessibility QA pass before recording; the last documented manual pass remains 2026-12-01.
 - [ ] Capture polished screenshots and publish the short portfolio walkthrough.
 - [ ] Complete stable v1.0 release review; retain v0.1.0 as a pre-release until all release gates are satisfied.
+
+
+## Maintenance review — 2026-12-29
+
+- [x] Verify current `main` commit `178fd7c0c6a903a146106c7f2a775f2bc975bf80` passed CI [run #249](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52415442307).
+- [x] Retain the 86-test API/Playwright regression suite and frontend syntax validation; the full 86-test run is [#232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- [x] Reconcile the Aster portfolio case study with the current 86-test status and the fresh manual QA release gate.
+- [ ] Complete fresh manual production and accessibility QA using `docs/release-readiness-checklist.md`.
+- [ ] Capture polished portfolio assets and complete the final release review before stable v1.0.
+
+The previous 2026-12-01 manual browser pass remains historical evidence; it does not replace the fresh production/accessibility release gate.
