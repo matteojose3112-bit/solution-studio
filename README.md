@@ -210,7 +210,7 @@ The post-cleanup GitHub Actions CI run completed successfully on `main` at commi
 - Added an upload lifecycle regression assertion proving a disk-rolled multipart temporary file is closed after request completion.
 - Added a separate `backend/requirements-dev.txt` so Playwright is installed for development/CI tests without adding it to the Render runtime dependencies.
 - CI stores the JUnit XML test report as a seven-day artifact. Fixtures are synthetic; no user documents are uploaded.
-- The current automated test target is 85 tests. A fresh manual production browser/accessibility QA date has not yet been scheduled.
+- The current automated test suite contains 86 tests. A fresh manual production browser/accessibility QA date has not yet been scheduled.
 
 
 ## Latest automated verification — 2026-12-28
