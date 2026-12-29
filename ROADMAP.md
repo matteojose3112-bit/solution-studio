@@ -73,7 +73,7 @@ Status reflects implemented work and checks completed to date. The integrated au
 
 ## Next priorities
 
-1. Follow the [stable v1.0 release readiness checklist](docs/release-readiness-checklist.md) to complete and record fresh manual production/accessibility QA; then capture polished screenshots and a short end-to-end demo using [the recording guide](docs/portfolio-demo-guide.md).
+1. Complete [issue #19](https://github.com/matteojose3112-bit/solution-studio/issues/19): follow the [stable v1.0 release readiness checklist](docs/release-readiness-checklist.md) to record fresh manual production/accessibility QA; then capture polished screenshots and a short end-to-end demo using [the recording guide](docs/portfolio-demo-guide.md).
 2. [x] Reproduce the Automation word-count result with a fixed input and add a focused regression test.
 3. Decide whether optional web research, document conversion, external automation integrations or additional website templates offer the strongest next value.
 4. Complete a stable v1.0 release review; retain the v0.1.0 tag as a pre-release until that review is complete.
