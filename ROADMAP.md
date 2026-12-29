@@ -1,6 +1,6 @@
 # Roadmap
 
-Status reflects implemented work and checks completed to date. The integrated automated suite contains 86 tests, including Playwright browser smoke checks, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. Manual production browser QA for all five studios and cross-studio navigation was completed on 2026-12-01; see the [README QA record](README.md#tests-and-browser-qa).
+Status reflects implemented work and checks completed to date. The integrated automated suite contains 86 tests, including Playwright browser smoke checks, and GitHub Actions runs backend tests and frontend JavaScript syntax checks. An initial manual production browser pass for all five studios and cross-studio navigation was completed on 2026-12-01; a fresh production/accessibility pass remains open under issue #19. See the [README QA record](README.md#tests-and-browser-qa).
 
 ## Phase 0 — Repository foundation
 - [x] Establish public repository and license
