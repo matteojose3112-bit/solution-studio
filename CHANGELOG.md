@@ -1,3 +1,10 @@
+## 2026-12-29 — Latest CI and release-gate reconciliation
+
+- Verified current `main` commit `178fd7c0c6a903a146106c7f2a775f2bc975bf80` passed CI [run #249](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52415442307).
+- Retained the 86-test API/Playwright result from [run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
+- Clarified that the 2026-12-01 manual browser pass is historical and that a fresh production/accessibility review remains required before stable v1.0.
+- No Render configuration or production deployment was changed.
+
 # Changelog
 
 Only implemented changes and verified deployment facts are recorded here.
