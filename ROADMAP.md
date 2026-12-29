@@ -135,7 +135,7 @@ No application-code change was justified by this maintenance pass. No production
 - [x] Apply the validated openpyxl and uvicorn requirement updates together on `main`; close superseded PRs #13 and #14 after their branches conflicted with the updated requirements file.
 - [x] Confirm the resulting `main` commit `4bba642` passes GitHub Actions CI (backend tests and frontend JavaScript syntax checks): [run #199](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52408556285).
 - [x] Confirm no dependency-update pull requests remain open.
-- [ ] Expand automated API/browser regression coverage tracked in [issue #19](https://github.com/matteojose3112-bit/solution-studio/issues/19).
+- [x] Expand automated API/browser regression coverage tracked in [issue #19](https://github.com/matteojose3112-bit/solution-studio/issues/19); all 86 tests and frontend syntax checks pass in [CI run #232](https://github.com/matteojose3112-bit/solution-studio/actions/runs/52410675509).
 - [ ] Capture a concise end-to-end portfolio demo and complete stable v1.0 release review.
 
 No hosted Render configuration, production service, credentials, or client data was changed.
